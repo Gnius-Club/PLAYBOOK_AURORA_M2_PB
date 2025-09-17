@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Misión A.U.R.O.R.A. - Protocolo II</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍✈️</span> <strong>Misión A.U.R.O.R.A. - Protocolo II</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está diseñada para ser energética y visual, manteniendo a los niños enganchados.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para mantener el ritmo de la misión.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Plan de Vuelo</h2>
+                <p class="overview-subtitle">Resumen de objetivos, materiales y preparación para el Director de Vuelo.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Introducir el concepto fundamental de la secuenciación (el orden de las instrucciones importa).</li>
+                                        <li>Practicar la creación de una secuencia lógica de pasos para resolver un problema simple.</li>
+                                        <li>Desarrollar habilidades de resolución de problemas a través del ensayo y error en un entorno de juego.</li>
+                                        <li>Fomentar la colaboración y la planificación en parejas.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">¡Llamada a la Acción!</strong></li>
+                                        <li><strong class="tactic-highlight">¡Entrenamiento de Pilotos!</strong></li>
+                                        <li><strong class="tactic-highlight">¡A Pilotar! - El Challenge</strong></li>
+                                        <li><strong class="tactic-highlight">¡Análisis Post-Vuelo!</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Creación de una secuencia correcta de comandos de arrastrar y soltar para guiar exitosamente al robot A.U.R.O.R.A. desde su punto de inicio hasta el objetivo final en la plataforma.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Presentación de diapositivas (3 diapositivas).</li>
+                                        <li>Plataforma de juego con el puzle de A.U.R.O.R.A.</li>
+                                        <li>Espacio en el aula para la actividad física (Brain Gym).</li>
+                                        <li>Un objeto para usar como "asteroide" (ej. una silla).</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Configuración del Entorno:</strong>
+                                            <ul>
+                                                <li>Asegurar que la plataforma de juego funcione en todos los dispositivos.</li>
+                                                <li>Tener la presentación lista y en orden.</li>
+                                                <li>Designar un punto A, un punto B y un "asteroide" en el aula para la actividad física.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión y ¡prepararse para actuar como un robot y un entusiasta Director de Vuelo!</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: ¡Llamada a la Acción! - Intro y Contexto ⏰ 5 minutos</h2>
+                <p>Captar la atención de los niños con una narrativa divertida y presentar la nueva misión.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: ¡Saludos, Pilotos de Élite! ⏰ 2 minutos</h3>
+                            <p>Celebrar el éxito de la misión anterior y generar entusiasmo.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Atención, cadetes! ¡Reportándose a la cabina de pilotaje! En la última misión, hicieron un trabajo increíble limpiando las instrucciones de A.U.R.O.R.A.. ¡Gracias a ustedes, el robot ha despertado!<br><br><em>(Hacer sonidos de robot)</em> ¡Bzzz... Clank... Bip... Bop!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡Un Robot Revuelto! ⏰ 3 minutos</h3>
+                            <p>Proyecta Diapositiva 1. Presentar el nuevo problema de forma cómica: A.U.R.O.R.A. lee las órdenes en el orden incorrecto.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Pero tenemos un nuevo y divertido problema! A.U.R.O.R.A. despertó... ¡pero con las ideas todas revueltas! Es como si se despertara y se pusiera los zapatos en las manos. ¡Qué locura!<br><br><em>(Señalar la animación)</em> ¡Miren! ¡Intenta girar cuando debería avanzar! Las instrucciones están perfectas, pero las está leyendo en el orden incorrecto. Su nueva misión, Pilotos de Rovers, es crear el 'Plan de Vuelo' perfecto. ¡Van a ser sus guías! ¿Listos para pilotar?</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: ¡Entrenamiento de Pilotos! - Brain Gym ⏰ 10 minutos</h2>
+                <p>Enseñar el concepto de secuencia a través de una actividad física y kinestésica.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: El Secreto de los Pasos ⏰ 4 minutos</h3>
+                            <p>Explicar por qué el orden importa con ejemplos físicos simples.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Fantástico! Para ser un buen piloto, solo necesitan saber que ¡EL ORDEN IMPORTA! Si le dices 'camina y luego abre la puerta'... ¡Auch! ¡Te golpeas!<br><br>¡Vamos a probarlo! ¡Todos de pie! Les daré dos órdenes. ¡Hagan lo que yo digo!<br><br>¡Orden 1: Den un paso adelante! ¡Orden 2: Salten! <em>(Alumnos lo hacen)</em>.<br><br>Ahora, escuchen con cuidado... ¿Qué pasaría si les digo... Orden 1: Siéntense en su silla. Orden 2: Den un paso adelante.? ¿Se puede? ¡No! ¡Porque el orden es incorrecto!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡Creando Nuestro Primer Plan de Vuelo! ⏰ 6 minutos</h3>
+                            <p>Realizar una actividad física donde los niños guían al profesor (actuando como un robot) a través de un recorrido con obstáculos.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Exacto! ¡Vamos a crear un plan para que YO llegue desde aquí hasta allá, pero cuidado con esa silla-asteroide!<br><br><em>(Actuando como robot)</em> Soy el robot. ¿Cuál es la primera orden que deben darme?<br><br><em>(Seguir las órdenes de los niños, exagerando los movimientos. Si una orden es incorrecta, chocar cómicamente con la silla).</em><br><br>¡Bip-bop! ¡Error! ¡Mi plan de vuelo era incorrecto! ¡Necesito un nuevo plan!<br><br><em>(Repetir hasta llegar al objetivo).</em><br><br>¡Lo lograron! ¡Crearon una secuencia, un plan paso a paso! ¡Eso es lo que harán con A.U.R.O.R.A.!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: ¡A Pilotar! - El Challenge ⏰ 15 minutos</h2>
+                <p>Los estudiantes aplican el concepto de secuenciación en la plataforma de juego.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: ¡Preparen sus Consolas! ⏰ 3 minutos</h3>
+                            <p>Proyecta Diapositiva 2. Explicar la interfaz de la misión y dar la señal de inicio.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡A sus puestos, pilotos! Reúnanse con su copiloto. A la izquierda, el mapa de Marte con A.U.R.O.R.A. y el cristal de hielo. A la derecha, su Caja de Comandos. ¡Y aquí abajo está su 'Plan de Vuelo'! ¡Arrastren los botones aquí para crear su secuencia! ¡En 3... 2... 1... A PILOTAR!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡Maniobras en Marte! ⏰ 12 minutos</h3>
+                            <p>Facilitar la actividad, actuando como un comentarista de carrera para mantener la energía alta.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant"><em>(Mientras caminas por el salón, comenta las jugadas)</em><br><br>"¡El equipo Halcón inicia con un 'Avanzar'! ¡Una jugada audaz! ¿Pero será suficiente para esquivar la roca?"<br><br>"¡Oh, no! ¡El equipo Cohete chocó! ¡No se preocupen, pilotos! ¡Reiniciando la simulación! ¡Ajusten su plan de vuelo!"<br><br>"¡Veo que el equipo Galaxia está planeando un giro a la izquierda! ¡Una estrategia interesante! ¡Veamos si funciona!"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: ¡Análisis Post-Vuelo! - Think-Pair-Share ⏰ 5 minutos</h2>
+                <p>Consolidar el aprendizaje a través de la reflexión y el intercambio de estrategias de resolución.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: ¡Formen Escuadrones de Vuelo! ⏰ 1 minuto</h3>
+                            <p>Agrupar a las parejas en equipos de cuatro para compartir sus experiencias.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡ATENCIÓN, PILOTOS! ¡Congelen sus controles! Ahora, cada pareja de pilotos se une a otra pareja. ¡Formen un escuadrón de vuelo de cuatro!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: ¡Compartiendo Estrategias! ⏰ 4 minutos</h3>
+                            <p>Proyecta Diapositiva 3. Guiar una breve discusión sobre los intentos fallidos y las soluciones exitosas.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">¡Escuadrones! Tienen dos minutos para compartir sus bitácoras de vuelo. Respondan: 1. ¿Cuál fue el primer plan que hicieron que NO funcionó? ¿Por qué chocaron? y 2. ¿Cuál fue el 'truco' o el paso clave que les ayudó a llegar al hielo?<br><br><em>(Tras la discusión)</em><br><br>¡Escucho estrategias de pilotos expertos! ¡Han guiado a A.U.R.O.R.A. a su objetivo y han salvado la misión una vez más! ¡Son los mejores pilotos de toda la galaxia! ¡Misión cumplida!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
